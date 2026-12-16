@@ -57,6 +57,10 @@ const ordered = [...entries].sort((a, b) => {
   return left < right ? -1 : left > right ? 1 : 0;
 });
 
+const sortedIds = [...ids].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
 mkdirSync(targetDir, { recursive: true });
 writeFileSync(join(targetDir, 'POSTS.json'), JSON.stringify({ posts: ordered }, null, 2) + '\n');
-console.log(`POSTS.json accepted: ${ordered.length} post(s) from @${[...handles][0]}`);
+console.log(
+  `POSTS.json accepted: ${ordered.length} post(s) from @${[...handles][0]} ` +
+    `(ids ${sortedIds[0]}..${sortedIds[sortedIds.length - 1]})`,
+);
