@@ -1,8 +1,8 @@
 # Pipeline Cone Mushroom
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-boost--x--daily--20261216--2000-111111)](https://make.fun/bounty/boost-x-daily-20261216-2000)
-[![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
-[![Node](https://img.shields.io/badge/node-22-339933)](https://nodejs.org/)
+[![make.fun · boost-x-daily-20261216-2000](https://make.fun/badge/boost-x-daily-20261216-2000.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261216-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261216-2000/akbar9696/boost-x-daily-20261216-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261216-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261216-2000/akbar9696/boost-x-daily-20261216-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261216-2000)
 
 Entry for the make.fun bounty
 [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261216-2000)
